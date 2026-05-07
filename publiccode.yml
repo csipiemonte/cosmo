@@ -1,9 +1,9 @@
-publiccodeYmlVersion: '0.2'
+publiccodeYmlVersion: "0"
 
 name: Cosmo
 url: "https://github.com/csipiemonte/cosmo"
 softwareVersion: "2.0.0"
-releaseDate: "2024-01-01" # Mandatory
+releaseDate: "2024-01-01"
 developmentStatus: development
 softwareType: standalone/web
 
@@ -24,7 +24,6 @@ usedBy:
 
 description:
     it:
-        genericName: Common Workspace
         shortDescription: >
             Cosmo è una scrivania digitale per gestire iter amministrativi, documenti, pratiche amministrative, mettendo in relazione anche fruitori diversi
         longDescription: >
@@ -44,24 +43,17 @@ description:
 legal:
     license: GPL-3.0-or-later
     mainCopyrightOwner: CSI-Piemonte
-    authorsFile: AUTHORS.txt
 
-maintenance: 
+maintenance:
     type: internal
-    contacts: 
+    contacts:
         - name: Domenico Lucà
           email: domenico.luca@csi.it
         - name: Eugenio Vota
           email: eugenio.vota@csi.it
 
 localisation:
-    localisationReady: yes 
-    availableLanguages: 
+    localisationReady: true
+    availableLanguages:
         - en
         - it
-
-it: 
-    countryExtensionVersion: '0.2'
-
-    riuso: 
-        codiceIPA: csi_piem
